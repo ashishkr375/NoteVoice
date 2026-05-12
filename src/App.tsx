@@ -353,7 +353,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF9F6] flex flex-col font-sans text-[#43423E]">
+    <div className="h-full w-full bg-[#FAF9F6] flex flex-col font-sans text-[#43423E]">
       {/* Header */}
       <nav className="h-16 border-b border-[#E5E2D9] px-8 flex items-center justify-between bg-white shrink-0 shadow-sm sticky top-0 z-10">
         <div className="flex items-center gap-3">
