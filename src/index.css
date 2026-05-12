@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body {
+    @apply h-full overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .markdown-preview h1 {
+    @apply text-4xl font-bold mb-8 text-[#2C2B28] font-serif;
+  }
+  .markdown-preview h2 {
+    @apply text-3xl font-bold mt-10 mb-6 text-[#2C2B28] font-serif;
+  }
+  .markdown-preview h3 {
+    @apply text-2xl font-bold mt-8 mb-4 text-[#2C2B28] font-serif;
+  }
+  .markdown-preview p {
+    @apply text-xl leading-relaxed mb-6 text-[#5C5A52] font-serif;
+  }
+  .markdown-preview ul {
+    @apply text-xl leading-relaxed list-disc list-outside mb-6 ml-6 text-[#5C5A52] space-y-2 font-serif;
+  }
+  .markdown-preview ol {
+    @apply text-xl leading-relaxed list-decimal list-outside mb-6 ml-6 text-[#5C5A52] space-y-2 font-serif;
+  }
+  .markdown-preview blockquote {
+    @apply border-l-4 border-[#8FA38B] pl-8 py-6 mb-8 italic text-[#7A7870] bg-[#FAF9F6] rounded-r-2xl font-serif text-lg shadow-sm;
+  }
+  .markdown-preview pre {
+    @apply bg-[#43423E] text-[#F4F2EB] p-6 rounded-2xl mb-8 overflow-x-auto text-sm shadow-inner font-mono;
+  }
+  .markdown-preview code {
+    @apply bg-[#E5E2D9] text-[#2C2B28] px-1.5 py-0.5 rounded-sm text-sm font-mono whitespace-pre-wrap break-words;
+  }
+  .markdown-preview pre code {
+    @apply bg-transparent text-inherit p-0 rounded-none whitespace-pre;
+  }
+  .markdown-preview a {
+    @apply text-[#8FA38B] hover:text-[#7D8F79] underline decoration-[#E5E2D9] hover:decoration-[#8FA38B] transition-colors;
+  }
+  .markdown-preview hr {
+    @apply my-10 border-t border-[#E5E2D9];
+  }
+
+  /* Specific styles for highlighted text during TTS */
+  .tts-highlight {
+    @apply bg-[#E2E8DF] border-b-2 border-[#8FA38B] px-0.5 rounded-sm text-[#2C2B28] transition-colors duration-[50ms] ease-out;
+  }
+}

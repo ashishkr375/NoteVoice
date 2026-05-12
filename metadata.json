@@ -1,0 +1,6 @@
+{
+  "name": "Read Aloud Markdown",
+  "description": "A web application that renders Markdown into a proper preview and reads the text aloud, highlighting each word as it is spoken without using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
